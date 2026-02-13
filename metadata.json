@@ -1,0 +1,4 @@
+{
+  "name": "Day Tracking Loan",
+  "description": "A comprehensive loan management dashboard with role-based access control (Admin/User), customer tracking, and daily note management. Features a simulated backend using local storage."
+}
